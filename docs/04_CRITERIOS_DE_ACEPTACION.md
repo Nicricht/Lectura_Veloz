@@ -447,3 +447,194 @@ La efectividad pedagógica deberá comprobarse experimentalmente y no podrá inf
 Los criterios deberán actualizarse cuando se incorporen nuevas funcionalidades.
 
 Todos los criterios se encuentran inicialmente pendientes de ejecución. La cobertura completa de los requisitos deberá revisarse mediante una matriz de trazabilidad antes de aprobar la especificación definitiva.
+
+## 12. Criterios adicionales derivados de la matriz de trazabilidad
+
+### CA-30. Detección de texto visible
+
+**Procedimiento:** Cargar una página web que contenga títulos, párrafos, botones, elementos ocultos y contenido fuera del área visible.
+
+**Resultado esperado:**
+
+- Identificar el texto visible correspondiente al contenido de lectura.
+- Conservar el orden original del texto.
+- Excluir elementos ocultos.
+- Actualizar la detección cuando cambie el contenido visible.
+- No modificar el contenido original de la página.
+
+**Requisitos asociados:** RF-01.
+
+### CA-31. Segmentación de palabras y oraciones
+
+**Entrada:** El perro corre hacia el gato. Después, el gato salta sobre una caja.
+
+**Resultado esperado:**
+
+- Identificar las dos oraciones.
+- Separar correctamente sus palabras.
+- Conservar los signos de puntuación.
+- Mantener las posiciones originales de las palabras.
+- No confundir los saltos de línea visuales con el final de una oración.
+
+**Casos adicionales:**
+
+- Abreviaturas.
+- Signos de interrogación y exclamación.
+- Números decimales.
+- Palabras con tildes.
+- Oraciones distribuidas en múltiples líneas.
+
+**Requisitos asociados:** RF-02.
+
+### CA-32. Configuración visual
+
+**Procedimiento:** Modificar el tamaño, la transparencia y la velocidad de una animación.
+
+**Resultado esperado:**
+
+- Aplicar correctamente cada configuración.
+- Mantener la escena asociada al texto correspondiente.
+- Conservar la secuencia y el significado de la representación.
+- Permitir recuperar la configuración predeterminada.
+
+**Requisitos asociados:** RF-25.
+
+### CA-33. Auditoría de dependencias
+
+**Procedimiento:** Inspeccionar todas las bibliotecas externas utilizadas por el proyecto.
+
+**Resultado esperado:**
+
+- Identificar cada dependencia y su versión.
+- Documentar su propósito.
+- Justificar su incorporación.
+- Registrar su tamaño y licencia.
+- Compararla con alternativas nativas cuando corresponda.
+- Eliminar dependencias innecesarias.
+
+**Requisitos asociados:** RNF-11.
+
+### CA-34. Independencia de componentes
+
+**Procedimiento:** Modificar un movimiento visual sin cambiar el funcionamiento del analizador lingüístico.
+
+**Resultado esperado:**
+
+- Modificar únicamente los componentes directamente relacionados.
+- Mantener operativo el análisis lingüístico.
+- Mantener operativas las funcionalidades no afectadas.
+- Superar las pruebas de regresión correspondientes.
+
+**Requisitos asociados:** RNF-12.
+
+### CA-35. Incorporación de nuevos recursos
+
+**Procedimiento:** Incorporar un nuevo concepto visual y asociarlo con un movimiento existente.
+
+**Ejemplo:** Incorporar un caballo y reutilizar una animación de desplazamiento compatible.
+
+**Resultado esperado:**
+
+- Registrar el nuevo concepto.
+- Asociarlo con su recurso gráfico.
+- Reutilizar los movimientos compatibles.
+- Reconocer el concepto en una oración.
+- No modificar el núcleo del sistema para incorporar el concepto.
+- No afectar las asociaciones existentes.
+
+**Requisitos asociados:** RNF-13.
+
+### CA-36. Compatibilidad con navegadores
+
+**Procedimiento:** Ejecutar las pruebas correspondientes al MVP en Google Chrome y Microsoft Edge.
+
+**Resultado esperado:**
+
+- Detectar y analizar el texto correctamente.
+- Recuperar los recursos visuales.
+- Reproducir las animaciones.
+- Mantener la superposición frente al texto.
+- Permitir controlar la reproducción.
+- No presentar errores que impidan utilizar las funcionalidades principales.
+
+Registrar las versiones de los navegadores utilizados.
+
+**Requisitos asociados:** RNF-14.
+
+### CA-37. Procesamiento del idioma español
+
+**Procedimiento:** Procesar un conjunto de oraciones en español que incluya diferentes estructuras lingüísticas.
+
+**Casos mínimos:**
+
+- Sustantivos singulares y plurales.
+- Verbos conjugados.
+- Palabras con tildes.
+- Adjetivos.
+- Negaciones.
+- Condiciones.
+- Causas.
+- Propósitos.
+- Referencias temporales.
+- Referencias espaciales.
+
+**Resultado esperado:**
+
+- Reconocer correctamente las estructuras contempladas por el alcance del MVP.
+- Conservar el significado original.
+- Identificar los casos que no puedan interpretarse de forma confiable.
+- No inventar información para completar interpretaciones desconocidas.
+
+Registrar la cantidad de interpretaciones correctas, incorrectas y no resueltas.
+
+El umbral de precisión y cobertura se establecerá mediante experimentos reproducibles.
+
+**Requisitos asociados:** RNF-15, RF-03, RF-04, RF-09.
+
+### CA-38. Auditoría de licencias
+
+**Procedimiento:** Revisar las licencias de las bibliotecas, imágenes, personajes, fuentes y animaciones incorporadas.
+
+**Resultado esperado:**
+
+- Identificar el origen de cada recurso.
+- Registrar su licencia.
+- Comprobar su compatibilidad con la distribución prevista del proyecto.
+- Incorporar las atribuciones obligatorias.
+- Excluir recursos cuya autorización de uso no pueda verificarse.
+
+**Requisitos asociados:** RNF-17.
+
+### CA-39. Comparación de complejidad
+
+**Procedimiento:** Comparar al menos dos alternativas técnicas cuando exista una decisión arquitectónica relevante.
+
+**Indicadores:**
+
+- Efectividad.
+- Precisión.
+- Tiempo de implementación.
+- Cantidad de dependencias.
+- Consumo de memoria RAM.
+- Utilización de CPU.
+- Almacenamiento.
+- Latencia.
+- Facilidad de mantenimiento.
+
+**Resultado esperado:**
+
+- Documentar las alternativas evaluadas.
+- Registrar las mediciones obtenidas.
+- Identificar las ventajas y limitaciones.
+- Justificar la alternativa seleccionada.
+- Priorizar la solución menos compleja cuando su efectividad sea equivalente.
+
+**Requisitos asociados:** RNF-25.
+
+## 13. Estado de los criterios adicionales
+
+Todos los criterios adicionales se encuentran pendientes de ejecución.
+
+La cobertura documental deberá actualizarse en la matriz de trazabilidad.
+
+La existencia de estos criterios no implica que los requisitos hayan sido implementados ni que su cumplimiento esté demostrado.
