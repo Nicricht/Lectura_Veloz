@@ -1,0 +1,40 @@
+
+[
+    {
+        "id": "LING-001",
+        "texto": "El perro corre hacia el gato.",
+        "esperado": {
+            "sujeto": "perro",
+            "accion": "correr",
+            "objeto": null,
+            "destino": "gato",
+            "relacion": "hacia",
+            "negacion": false
+        }
+    },
+    {
+        "id": "LING-002",
+        "texto": "El gato salta sobre una caja.",
+        "esperado": {
+            "sujeto": "gato",
+            "accion": "saltar",
+            "objeto": null,
+            "destino": null,
+            "referencia_espacial": "caja",
+            "relacion": "sobre",
+            "negacion": false
+        }
+    },
+    {
+        "id": "LING-003",
+        "texto": "El pájaro vuela hacia el árbol.",
+        "esperado": {
+            "sujeto": "pájaro",
+            "accion": "volar",
+            "objeto": null,
+            "destino": "árbol",
+            "relacion": "hacia",
+            "negacion": false
+        }
+    }
+]
